@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Antigravity</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description (PAD) for Stemmoria 1.0.0</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Christian Silberbauer</Company_Name>
+    <Address_1 />
+    <Address_2 />
+    <City_Town />
+    <State_Province />
+    <Zip_Postal_Code />
+    <Country>Germany</Country>
+    <Company_WebSite_URL>https://stemmoria.com/?lang=en</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Christian</Author_First_Name>
+      <Author_Last_Name>Silberbauer</Author_Last_Name>
+      <Author_Email>info@stemmoria.com</Author_Email>
+      <Contact_First_Name>Christian</Contact_First_Name>
+      <Contact_Last_Name>Silberbauer</Contact_Last_Name>
+      <Contact_Email>info@stemmoria.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>info@stemmoria.com</Sales_Email>
+      <Support_Email>info@stemmoria.com</Support_Email>
+      <General_Email>info@stemmoria.com</General_Email>
+      <Sales_Phone />
+      <Support_Phone />
+      <General_Phone />
+      <Fax_Phone />
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Stemmoria</Program_Name>
+    <Program_Version>1.0.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>18</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>29.00</Program_Cost_Dollars>
+    <Program_Cost_Other_Code>EUR</Program_Cost_Other_Code>
+    <Program_Cost_Other>29.00</Program_Cost_Other>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Win10 x64,Win11 x64,Linux x64</Program_OS_Support>
+    <Program_Language>English,German,French,Italian,Spanish,Portuguese,Chinese,Dutch,Polish,Czech,Slovak,Danish,Norwegian,Swedish,Hungarian,Icelandic,Turkish,Russian,Ukrainian,Japanese,Korean,Arabic,Hebrew</Program_Language>
+    <Program_Change_Info>Initial public release 1.0.0 with 23 languages (including CJK and RTL), offline SQLite storage, GEDCOM/GEN-Master import, guided quality Assistant, local AI media analysis, and printable family trees.</Program_Change_Info>
+    <Program_Specific_Category>Home &amp; Education</Program_Specific_Category>
+    <Program_Category_Class>Home &amp; Hobby::Genealogy</Program_Category_Class>
+    <Program_System_Requirements>Windows 10/11 (64-bit) or 64-bit Linux; no separate Java installation required.</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>70585304</File_Size_Bytes>
+      <File_Size_K>68931</File_Size_K>
+      <File_Size_MB>67.32</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+      <Expire_Count />
+      <Expire_Based_On />
+      <Expire_Other_Info>Free forever edition (view trees of any size, edit up to 50 people); one-time Premium purchase unlocks unlimited editing.</Expire_Other_Info>
+      <Expire_Month />
+      <Expire_Day />
+      <Expire_Year />
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>genealogy,family tree,GEDCOM,ancestry,pedigree,offline,privacy,no subscription,GEN-Master,SQLite</Keywords>
+      <Char_Desc_45>Offline genealogy &amp; family tree app.</Char_Desc_45>
+      <Char_Desc_80>Calm offline genealogy software with GEDCOM, 23 languages &amp; no subscription.</Char_Desc_80>
+      <Char_Desc_250>Stemmoria is an offline desktop genealogy application for Windows and Linux. Import GEDCOM, SQLite, or GEN-Master trees, manage photos and documents, run guided quality checks, and print styled family trees in 23 languages with no subscription.</Char_Desc_250>
+      <Char_Desc_450>Stemmoria is a calm, offline desktop genealogy application for Windows and Linux that keeps your family history locally on your computer without cloud accounts or monthly subscriptions. Open and view GEDCOM, SQLite, and legacy GEN-Master trees of any size for free, attach photos and documents, check data quality with the guided Assistant, and design printable family trees in 23 languages (including CJK and RTL for Arabic and Hebrew).</Char_Desc_450>
+      <Char_Desc_2000>Stemmoria is a calm, offline desktop genealogy application for Windows and Linux that keeps your family history locally on your computer without cloud accounts or monthly subscriptions. Open and view GEDCOM, SQLite, and legacy GEN-Master trees of any size for free, attach photos and documents, check data quality with the guided Assistant, and design printable family trees in 23 languages (including CJK and RTL for Arabic and Hebrew). Stemmoria Free is free forever with no time limit (view any size, edit up to 50 people). Stemmoria Premium unlocks unlimited editing as a fair one-time purchase with local purchasing power pricing.</Char_Desc_2000>
+    </English>
+    <German>
+      <Keywords>ahnenforschung,stammbaum,genealogie,GEDCOM,offline,datenschutz,ohne abo,GEN-Master,SQLite</Keywords>
+      <Char_Desc_45>Offline-Ahnenforschung &amp; Stammbaum-App.</Char_Desc_45>
+      <Char_Desc_80>Ruhige Offline-Ahnenforschung mit GEDCOM, 23 Sprachen und ganz ohne Abo.</Char_Desc_80>
+      <Char_Desc_250>Stemmoria ist eine Offline-Desktop-Software für Ahnenforschung unter Windows und Linux. Importiere GEDCOM-, SQLite- oder GEN-Master-Dateien, verwalte Fotos, prüfe Datenqualität und drucke gestaltete Stammbäume in 23 Sprachen ohne Abo.</Char_Desc_250>
+      <Char_Desc_450>Stemmoria ist eine ruhige, moderne Offline-Software für Ahnenforschung unter Windows und Linux. Alle Familiendaten bleiben lokal auf dem eigenen Computer – ohne Cloud, Konto oder Abo. Öffne beliebig große GEDCOM-, SQLite- und GEN-Master-Stammbäume gratis, verwalte Fotos und Urkunden, nutze den geführten Prüf- und Medienassistenten und drucke gestaltete Stammbäume in 23 Sprachen (inkl. CJK und RTL).</Char_Desc_450>
+      <Char_Desc_2000>Stemmoria ist eine ruhige, moderne Offline-Software für Ahnenforschung unter Windows und Linux. Alle Familiendaten bleiben lokal auf dem eigenen Computer – ohne Cloud, Konto oder Abo. Öffne beliebig große GEDCOM-, SQLite- und GEN-Master-Stammbäume gratis, verwalte Fotos und Urkunden, nutze den geführten Prüf- und Medienassistenten und drucke gestaltete Stammbäume in 23 Sprachen (inkl. CJK und RTL). Stemmoria Free ist dauerhaft kostenlos ohne Zeitlimit (beliebig große Stammbäume ansehen, bis 50 Personen frei bearbeiten). Stemmoria Premium schaltet die unbegrenzte Bearbeitung als fairer Einmalkauf frei.</Char_Desc_2000>
+    </German>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://stemmoria.com/?lang=en</Application_Info_URL>
+      <Application_Order_URL>https://stemmoria.com/pricing.php?lang=en</Application_Order_URL>
+      <Application_Screenshot_URL>https://stemmoria.com/doc/help/img/en/tree.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://stemmoria.com/web-app-manifest-512x512.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/chrissilb/stemmoria-releases/main/stemmoria_pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://stemmoria.com/downloads/Stemmoria_windows-x64_1_0_0.exe</Primary_Download_URL>
+      <Secondary_Download_URL>https://stemmoria.com/downloads/Stemmoria_linux-x64_1_0_0.sh</Secondary_Download_URL>
+      <Additional_Download_URL_1>https://stemmoria.com/download.php?lang=en</Additional_Download_URL_1>
+      <Additional_Download_URL_2 />
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Free to list and distribute unmodified installer link from https://stemmoria.com/downloads/.</Distribution_Permissions>
+    <EULA>https://stemmoria.com/terms.php?lang=en</EULA>
+  </Permissions>
+</XML_DIZ_INFO>
