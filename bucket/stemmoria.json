@@ -14,7 +14,7 @@
     },
     "installer": {
         "script": [
-            "Invoke-ExternalCommand -FilePath \"$dir\\dl.exe\" -ArgumentList @('-q', '-dir', $dir) | Out-Null",
+            "Invoke-ExternalCommand -FilePath \"$dir\\dl.exe\" -ArgumentList @('-q', '-dir', $dir, '-Vsys.programGroupDisabled$Boolean=true', '-VcreateDesktopLinkAction$Boolean=false') | Out-Null",
             "Remove-Item \"$dir\\dl.exe\" -Force -ErrorAction SilentlyContinue"
         ]
     },
