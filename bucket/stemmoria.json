@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Calm offline desktop genealogy application with GEDCOM support, 23 languages (including CJK and RTL), and no subscription.",
     "homepage": "https://stemmoria.com/?lang=en",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://stemmoria.com/downloads/Stemmoria_windows-x64_1_0_0.exe#/dl.exe",
-            "hash": "28e36283d63d426aa697b3c36b930eb789cf3762486487b8cf824e92b5c59525"
+            "url": "https://stemmoria.com/downloads/Stemmoria_windows-x64_1_0_1.exe#/dl.exe",
+            "hash": "98ebaf88fdc3baf2db120f6fc515ae68e46c4be33433c30b2a7155c8437cdbe1"
         }
     },
     "installer": {

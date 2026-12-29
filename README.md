@@ -27,7 +27,7 @@ See local pricing for your country at [stemmoria.com/pricing.php](https://stemmo
 ## Download & Install
 
 - **Official Website:** [stemmoria.com/download.php](https://stemmoria.com/download.php?lang=en)
-- **GitHub Releases:** [Stemmoria 1.0.0](https://github.com/chrissilb/stemmoria-releases/releases/tag/v1.0.0)
+- **GitHub Releases:** [Stemmoria 1.0.1](https://github.com/chrissilb/stemmoria-releases/releases/tag/v1.0.1)
 - **Windows (`winget` – PR pending):** `winget install ChristianSilberbauer.Stemmoria` ([microsoft/winget-pkgs #519079](https://github.com/microsoft/winget-pkgs/pull/519079))
 ### Scoop (Windows)
 ```powershell
@@ -35,12 +35,12 @@ scoop install https://raw.githubusercontent.com/chrissilb/stemmoria-releases/mai
 ```
 - **PAD 4.0 XML:** [stemmoria_pad.xml](https://raw.githubusercontent.com/chrissilb/stemmoria-releases/main/stemmoria_pad.xml)
 
-### SHA-256 Verification (`v1.0.0`)
+### SHA-256 Verification (`v1.0.1`)
 
 | File | Size | SHA-256 |
 | :--- | :--- | :--- |
-| `Stemmoria_windows-x64_1_0_0.exe` | 67.32 MB (`70,585,304` B) | `28e36283d63d426aa697b3c36b930eb789cf3762486487b8cf824e92b5c59525` |
-| `Stemmoria_linux-x64_1_0_0.sh` | 68.76 MB (`72,102,226` B) | `65e45c0b27a405bdf3a25a9e622f6b015f7af4a5cad60951c0e9201e515d249d` |
+| `Stemmoria_windows-x64_1_0_1.exe` | 69.88 MB (`73,278,936` B) | `98ebaf88fdc3baf2db120f6fc515ae68e46c4be33433c30b2a7155c8437cdbe1` |
+| `Stemmoria_linux-x64_1_0_1.sh` | 71.56 MB (`75,039,835` B) | `e95fbac8066b203d731ed323246579c497c8ecd54cdee6c366aafcb525f60880` |
 
 ![Stemmoria main workspace](https://stemmoria.com/doc/help/img/en/mainwindow.png)
 
@@ -48,8 +48,8 @@ scoop install https://raw.githubusercontent.com/chrissilb/stemmoria-releases/mai
 
 | Language | Link | Language | Link |
 | :--- | :--- | :--- | :--- |
-| English | [stemmoria.com/?lang=en](https://stemmoria.com/?lang=en) | Dansk | [stemmoria.com/?lang=da](https://stemmoria.com/?lang=da) |
-| Deutsch | [stemmoria.com/](https://stemmoria.com/) | Norsk (Bokmål) | [stemmoria.com/?lang=nb](https://stemmoria.com/?lang=nb) |
+| English | [stemmoria.com/](https://stemmoria.com/) | Dansk | [stemmoria.com/?lang=da](https://stemmoria.com/?lang=da) |
+| Deutsch | [stemmoria.com/?lang=de](https://stemmoria.com/?lang=de) | Norsk (Bokmål) | [stemmoria.com/?lang=nb](https://stemmoria.com/?lang=nb) |
 | Français | [stemmoria.com/?lang=fr](https://stemmoria.com/?lang=fr) | Svenska | [stemmoria.com/?lang=sv](https://stemmoria.com/?lang=sv) |
 | Italiano | [stemmoria.com/?lang=it](https://stemmoria.com/?lang=it) | Magyar | [stemmoria.com/?lang=hu](https://stemmoria.com/?lang=hu) |
 | Español | [stemmoria.com/?lang=es](https://stemmoria.com/?lang=es) | Íslenska | [stemmoria.com/?lang=is](https://stemmoria.com/?lang=is) |

@@ -3,7 +3,7 @@
   <MASTER_PAD_VERSION_INFO>
     <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
     <MASTER_PAD_EDITOR>Antigravity</MASTER_PAD_EDITOR>
-    <MASTER_PAD_INFO>Portable Application Description (PAD) for Stemmoria 1.0.0</MASTER_PAD_INFO>
+    <MASTER_PAD_INFO>Portable Application Description (PAD) for Stemmoria 1.0.1</MASTER_PAD_INFO>
   </MASTER_PAD_VERSION_INFO>
   <Company_Info>
     <Company_Name>Christian Silberbauer</Company_Name>
@@ -34,26 +34,26 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Stemmoria</Program_Name>
-    <Program_Version>1.0.0</Program_Version>
+    <Program_Version>1.0.1</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>18</Program_Release_Day>
+    <Program_Release_Day>27</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>29.00</Program_Cost_Dollars>
     <Program_Cost_Other_Code>EUR</Program_Cost_Other_Code>
     <Program_Cost_Other>29.00</Program_Cost_Other>
     <Program_Type>Shareware</Program_Type>
-    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Release_Status>Minor Update</Program_Release_Status>
     <Program_Install_Support>Install and Uninstall</Program_Install_Support>
     <Program_OS_Support>Win10 x64,Win11 x64,Linux x64</Program_OS_Support>
     <Program_Language>English,German,French,Italian,Spanish,Portuguese,Chinese,Dutch,Polish,Czech,Slovak,Danish,Norwegian,Swedish,Hungarian,Icelandic,Turkish,Russian,Ukrainian,Japanese,Korean,Arabic,Hebrew</Program_Language>
-    <Program_Change_Info>Initial public release 1.0.0 with 23 languages (including CJK and RTL), offline SQLite storage, GEDCOM/GEN-Master import, guided quality Assistant, local AI media analysis, and printable family trees.</Program_Change_Info>
+    <Program_Change_Info>Version 1.0.1 maintenance update: bundled Adoptium Java 20.0.2 runtime, improved updater compatibility, and minor stability fixes across Windows and Linux.</Program_Change_Info>
     <Program_Specific_Category>Home &amp; Education</Program_Specific_Category>
     <Program_Category_Class>Home &amp; Hobby::Genealogy</Program_Category_Class>
     <Program_System_Requirements>Windows 10/11 (64-bit) or 64-bit Linux; no separate Java installation required.</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>70585304</File_Size_Bytes>
-      <File_Size_K>68931</File_Size_K>
-      <File_Size_MB>67.32</File_Size_MB>
+      <File_Size_Bytes>73278936</File_Size_Bytes>
+      <File_Size_K>71561</File_Size_K>
+      <File_Size_MB>69.88</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -92,8 +92,8 @@
       <Application_XML_File_URL>https://raw.githubusercontent.com/chrissilb/stemmoria-releases/main/stemmoria_pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://stemmoria.com/downloads/Stemmoria_windows-x64_1_0_0.exe</Primary_Download_URL>
-      <Secondary_Download_URL>https://stemmoria.com/downloads/Stemmoria_linux-x64_1_0_0.sh</Secondary_Download_URL>
+      <Primary_Download_URL>https://stemmoria.com/downloads/Stemmoria_windows-x64_1_0_1.exe</Primary_Download_URL>
+      <Secondary_Download_URL>https://stemmoria.com/downloads/Stemmoria_linux-x64_1_0_1.sh</Secondary_Download_URL>
       <Additional_Download_URL_1>https://stemmoria.com/download.php?lang=en</Additional_Download_URL_1>
       <Additional_Download_URL_2 />
     </Download_URLs>
