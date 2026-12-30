@@ -26,7 +26,8 @@ See local pricing for your country at [stemmoria.com/pricing.php](https://stemmo
 
 ## Download & Install
 
-- **Official Website:** [stemmoria.com/download.php](https://stemmoria.com/download.php?lang=en)
+- **Official Website:** [stemmoria.com/download.php](https://stemmoria.com/download.php)
+- **Linux Flatpak Bundle (100% offline sandbox):** [Stemmoria_linux-x64_1_0_1.flatpak](https://github.com/chrissilb/stemmoria-releases/releases/download/v1.0.1/Stemmoria_linux-x64_1_0_1.flatpak) (latpak install Stemmoria_linux-x64_1_0_1.flatpak)
 - **GitHub Releases:** [Stemmoria 1.0.1](https://github.com/chrissilb/stemmoria-releases/releases/tag/v1.0.1)
 - **Windows (`winget` – PR pending):** `winget install ChristianSilberbauer.Stemmoria` ([microsoft/winget-pkgs #519079](https://github.com/microsoft/winget-pkgs/pull/519079))
 ### Scoop (Windows)
